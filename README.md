@@ -1,3 +1,6 @@
+> [!IMPORTANT]
+> This repository is no longer maintained. Please download and use the new version, [**LinkedSV 2.0**](https://github.com/TheFangLab/LinkedSV2).
+
 # Users' Guide
 
 LinkedSV is a novel structural variant caller for 10X Genomics (linked-read) sequencing data. It detects deletions, duplications, inversions and translocations using evidence from the barcoded reads. 
