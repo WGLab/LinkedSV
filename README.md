@@ -1,5 +1,5 @@
 > [!IMPORTANT]
-> This repository is no longer maintained. Please download and use the new version, [**LinkedSV 2.0**](https://github.com/TheFangLab/LinkedSV2).
+> This repository is no longer maintained. Please download and use the new version, [**LinkedSV2**](https://github.com/TheFangLab/LinkedSV2).
 
 # Users' Guide
 
